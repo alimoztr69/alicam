@@ -14,7 +14,7 @@ Proje analiz ve tasarım aşamasındadır. Kod geliştirme bahar döneminde baş
 
 ## Planlanan teknolojiler
 
-Java Spring Boot, React, Python FastAPI, PostgreSQL/PostGIS, Elasticsearch, Docker, GitHub Actions
+Java Spring Boot, React Native (mobil), React (web), Python FastAPI, PostgreSQL/PostGIS, Elasticsearch, Docker, GitHub Actions
 
 ## Seçilen web tasarımı
 
